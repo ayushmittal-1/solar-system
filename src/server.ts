@@ -38,10 +38,11 @@ const startServer = async () => {
     await neo4jDriver.verifyConnectivity();
     console.log('Neo4j connection established');
 
+
     await initializeNeo4jSchema();
 
     app.listen(PORT, () => {
-      console.log(`Server is running on port ${PORT}`);
+      console.log(`Server is running on port ${PORT} 🚀`);
     });
   } catch (error) {
     console.error('Error starting server:', error);

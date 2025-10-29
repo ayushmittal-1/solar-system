@@ -18,6 +18,9 @@ export const AppDataSource = new DataSource({
   database: process.env.DB_DATABASE,
   synchronize: true,
   logging: false,
+  ssl: {
+    rejectUnauthorized: false  
+  },
   entities: [User, Task, Meeting, Document, Message, Integration],
   subscribers: [],
   migrations: [],
